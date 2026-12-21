@@ -101,6 +101,7 @@ Route<dynamic>? onGenerateRoute(RouteSettings settings) {
   return _page(const _RouteErrorScreen(), settings);
 }
 
+
 MaterialPageRoute<dynamic> _page(Widget child, RouteSettings settings) {
   return MaterialPageRoute<dynamic>(settings: settings, builder: (_) => child);
 }
