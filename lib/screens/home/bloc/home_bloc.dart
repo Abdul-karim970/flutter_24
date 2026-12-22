@@ -7,11 +7,12 @@ class CounterBloc extends Bloc<HomeEvents, CounterState> {
   CounterBloc() : super(InitialState(0)) {
     on<HomeEvents>((event, emit) {
       if (event is Increment) {
-        state.count += 1;
+
+        emit(ValueState(state.count += event.inputValue));
       } else if (event is Decrement) {
-        state.count -= 1;
+        emit(ValueState(state.count -= event.inputValue));
       } else {
-        state.count = 0;
+        emit(ValueState(state.count = event.inputValue));
       }
     });
   }

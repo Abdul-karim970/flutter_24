@@ -3,6 +3,7 @@ import 'package:flutter_24/navigation/route_arguments.dart';
 import 'package:flutter_24/navigation/routes.dart';
 import 'package:flutter_24/screens/complaint/complaint_detail_screen.dart';
 import 'package:flutter_24/screens/complaint/complaints_list_screen.dart';
+import 'package:flutter_24/screens/counter/counter.dart';
 import 'package:flutter_24/screens/faq/faq_detail_screen.dart';
 import 'package:flutter_24/screens/faq/faqs_list_screen.dart';
 import 'package:flutter_24/screens/home/home_page.dart';
@@ -36,6 +37,8 @@ Route<dynamic>? onGenerateRoute(RouteSettings settings) {
       return _page(const ComplaintsListScreen(), settings);
     case AppRoutes.faqs:
       return _page(const FaqsListScreen(), settings);
+    case AppRoutes.counterPage:
+      return _page(const Counter(), settings);
     case AppRoutes.studentDetails:
       if (arguments is RecordRouteArguments) {
         return _page(
